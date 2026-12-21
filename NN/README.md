@@ -10,7 +10,7 @@
 - `nn_perceptron_experiments.ipynb` - experiments with a single neuron, the perceptron rule, and gradient descent.
 - `nn_mlp_nonlinear.ipynb` - experiments with hidden layers, manual backpropagation, and `MLPClassifier`.
 - `dataset_nn_linear.csv` - generated linearly separable dataset.
-- `dataset_nn_circles.csv` - generated concentric-circles dataset.
+- `dataset_nn_circles.csv` - generated disc-and-ring dataset.
 - `requirements.txt` - pinned Python dependencies.
 - `.gitignore` - ignores virtual environments and Jupyter checkpoints.
 
